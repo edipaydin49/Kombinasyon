@@ -1,0 +1,92 @@
+[
+  {
+    "Match": "ikas Ey\u00FCpspor - Be\u015Fikta\u015F",
+    "%1": 10,
+    "%X": 33,
+    "%2": 33
+  },
+  {
+    "Match": "Sipay Bodrum FK - Ataka\u015F Hatayspor",
+    "%1": 33,
+    "%X": 10,
+    "%2": 33
+  },
+  {
+    "Match": "Net Global Sivasspor - T\u00FCmosan Konyaspor",
+    "%1": 33,
+    "%X": 33,
+    "%2": 10
+  },
+  {
+    "Match": "Onvo Antalyaspor - Kas\u0131mpa\u015Fa",
+    "%1": 33,
+    "%X": 33,
+    "%2": 33
+  },
+  {
+    "Match": "Reeder Samsunspor - \u00C7aykur Rizespor",
+    "%1": 33,
+    "%X": 33,
+    "%2": 33
+  },
+  {
+    "Match": "Bellona Kayserispor - G\u00F6ztepe",
+    "%1": 33,
+    "%X": 33,
+    "%2": 33
+  },
+  {
+    "Match": "Corendon Alanyaspor - Adana Demirspor",
+    "%1": 33,
+    "%X": 33,
+    "%2": 33
+  },
+  {
+    "Match": "Trabzonspor - Gaziantep FK",
+    "%1": 33,
+    "%X": 33,
+    "%2": 33
+  },
+  {
+    "Match": "Galatasaray - Fenerbah\u00E7e",
+    "%1": 33,
+    "%X": 33,
+    "%2": 33
+  },
+  {
+    "Match": "Bayern M\u00FCnih - Eintracht Frankfurt",
+    "%1": 33,
+    "%X": 33,
+    "%2": 33
+  },
+  {
+    "Match": "Lille - Monaco",
+    "%1": 33,
+    "%X": 33,
+    "%2": 33
+  },
+  {
+    "Match": "Olympique Lyon - Paris St Germain",
+    "%1": 33,
+    "%X": 33,
+    "%2": 33
+  },
+  {
+    "Match": "Aston Villa - Chelsea",
+    "%1": 33,
+    "%X": 33,
+    "%2": 33
+  },
+  {
+    "Match": "Manchester City - Liverpool",
+    "%1": 33,
+    "%X": 33,
+    "%2": 33
+  },
+  {
+    "Match": "Valencia - Atletico Madrid",
+    "%1": 33,
+    "%X": 33,
+    "%2": 33
+  }
+]
